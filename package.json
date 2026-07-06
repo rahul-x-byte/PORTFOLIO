@@ -1,0 +1,9 @@
+{
+  "name": "rahul-cyberpunk-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Cyberpunk animated portfolio with split CSS, animation, and Node.js backend folders.",
+  "scripts": {
+    "start": "node backend/server.js"
+  }
+}
